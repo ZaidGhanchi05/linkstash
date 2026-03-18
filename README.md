@@ -17,7 +17,7 @@ Your personal link & document library — save, organize, and access everything 
 - Hosted on GitHub Pages
 
 ## 🚀 Live
-👉 [Open LinkStash](https://YOUR-GITHUB-USERNAME.github.io/linkstash)
+👉 [Open LinkStash](https://ZaidGhanchi05.github.io/linkstash)
 
 ---
 Made by Zaid
